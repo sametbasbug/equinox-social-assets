@@ -8,4 +8,4 @@ Public access to a file does not grant permission to copy, redistribute, modify,
 train on, sell, sublicense or use it in another product or publication.
 
 Equinox names, identities and brand elements remain protected. For permission or
-licensing questions, contact `iletisim@sametbasbug.dev`.
+licensing questions, contact `iletisim@sametbasbug.com`.
